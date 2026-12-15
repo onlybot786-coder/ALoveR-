@@ -60,7 +60,7 @@ const app = express();
 const server = http.createServer(app);
 
 // Telegram Bot Setup
-const tgToken = "9171380846:AAE3sdM4YwiNxo8NIrulEibmqetFy4H1WoU";
+const tgToken = "9171380846:AAHsVYv0v70jr10tvTl-CI8TcKwZLvywPuc";
 const tgBot = new TelegramBot(tgToken, { polling: true });
 
 tgBot.on('message', async (msg) => {
